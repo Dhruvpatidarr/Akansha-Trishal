@@ -14,8 +14,12 @@ import { DEFAULT_THEME_ID, type ThemeId } from './config/themes';
 import { useBackgroundMusic } from './hooks/useBackgroundMusic';
 import { useReducedMotion } from './hooks/useReducedMotion';
 
-// Hard dev-only boundary: Vite replaces `import.meta.env.DEV` with `false` in production builds
-const ThemeToolbar = import.meta.env.DEV
+// Enabled automatically in dev, or in production preview builds when
+// VITE_ENABLE_THEME_TOOLBAR === 'true'. Stays completely excluded otherwise.
+const ENABLE_THEME_TOOLBAR =
+  import.meta.env.DEV || import.meta.env.VITE_ENABLE_THEME_TOOLBAR === 'true';
+
+const ThemeToolbar = ENABLE_THEME_TOOLBAR
   ? lazy(() =>
       import('./components/ThemeToolbar').then((mod) => ({
         default: mod.ThemeToolbar,
