@@ -1,0 +1,168 @@
+/* ==========================================================================
+   Centralised Design Tokens & Eight Predefined Colour Themes
+   Every HEX value below is copied verbatim from the authoritative palettes.
+   Derived translucent shades are mixed solely from those palette tokens.
+   ========================================================================== */
+
+:root,
+[data-theme='burgundy'] {
+  /* Palette 1 — Original Burgundy (Default) */
+  --bg-primary: #421925;
+  --bg-secondary: #542332;
+  --bg-dark: #35141d;
+  --accent-soft: #542332;
+  --accent-mid: #c5a36a;
+  --gold: #c5a36a;
+  --gold-bright: #c5a36a;
+  --text-main: #f2e6d2;
+  --btn-solid-text: #35141d;
+  --bg-ivory: #f2e6d2;
+  --text-on-ivory: #35141d;
+  --gold-on-ivory: #542332;
+}
+
+[data-theme='peacock'] {
+  /* Palette 2 — Royal Peacock */
+  --bg-primary: #102b35;
+  --bg-secondary: #174d55;
+  --bg-dark: #102b35;
+  --accent-soft: #24736d;
+  --accent-mid: #c5a15a;
+  --gold: #c5a15a;
+  --gold-bright: #c5a15a;
+  --text-main: #f0e7d5;
+  --btn-solid-text: #102b35;
+  --bg-ivory: #f0e7d5;
+  --text-on-ivory: #102b35;
+  --gold-on-ivory: #174d55;
+}
+
+[data-theme='ochre'] {
+  /* Palette 3 — Antique Gold & Ochre */
+  --bg-primary: #302313;
+  --bg-secondary: #51401f;
+  --bg-dark: #302313;
+  --accent-soft: #806322;
+  --accent-mid: #b28a3e;
+  --gold: #b28a3e;
+  --gold-bright: #e7d6ae;
+  --text-main: #e7d6ae;
+  --btn-solid-text: #302313;
+  --bg-ivory: #e7d6ae;
+  --text-on-ivory: #302313;
+  --gold-on-ivory: #51401f;
+}
+
+[data-theme='rosewood'] {
+  /* Palette 4 — Rosewood & Antique Blush */
+  --bg-primary: #301923;
+  --bg-secondary: #512638;
+  --bg-dark: #301923;
+  --accent-soft: #793c55;
+  --accent-mid: #a96879;
+  --gold: #c99a9b;
+  --gold-bright: #f0e3d8;
+  --text-main: #f0e3d8;
+  --btn-solid-text: #301923;
+  --bg-ivory: #f0e3d8;
+  --text-on-ivory: #301923;
+  --gold-on-ivory: #793c55;
+}
+
+[data-theme='soft-rosewood'] {
+  /* Palette 5 — Soft Rosewood & Powder Blush (Light stationery mapping) */
+  --bg-primary: #ead5d5;
+  --bg-secondary: #d6b4b8;
+  --bg-dark: #f6ece7;
+  --accent-soft: #b28b96;
+  --accent-mid: #896775;
+  --gold: #59414b;
+  --gold-bright: #59414b;
+  --text-main: #59414b;
+  --btn-solid-text: #f6ece7;
+  --bg-ivory: #f6ece7;
+  --text-on-ivory: #59414b;
+  --gold-on-ivory: #896775;
+}
+
+[data-theme='misty-sapphire'] {
+  /* Palette 6 — Misty Sapphire & Champagne (Light stationery mapping) */
+  --bg-primary: #d9e4ea;
+  --bg-secondary: #afc3d2;
+  --bg-dark: #f4f0e6;
+  --accent-soft: #718da5;
+  --accent-mid: #c8b58d;
+  --gold: #344b61;
+  --gold-bright: #344b61;
+  --text-main: #344b61;
+  --btn-solid-text: #f4f0e6;
+  --bg-ivory: #f4f0e6;
+  --text-on-ivory: #344b61;
+  --gold-on-ivory: #344b61;
+}
+
+[data-theme='soft-apricot'] {
+  /* Palette 7 — Soft Apricot & Champagne (Light stationery mapping) */
+  --bg-primary: #f3dcc5;
+  --bg-secondary: #ebc1a3;
+  --bg-dark: #faf1e6;
+  --accent-soft: #d99a76;
+  --accent-mid: #b87858;
+  --gold: #80513d;
+  --gold-bright: #80513d;
+  --text-main: #80513d;
+  --btn-solid-text: #faf1e6;
+  --bg-ivory: #faf1e6;
+  --text-on-ivory: #80513d;
+  --gold-on-ivory: #80513d;
+}
+
+[data-theme='butter-yellow'] {
+  /* Palette 8 — Butter Yellow & Soft Marigold (Light stationery mapping) */
+  --bg-primary: #f0e2b9;
+  --bg-secondary: #e0ca8d;
+  --bg-dark: #faf5e8;
+  --accent-soft: #c8ac64;
+  --accent-mid: #a68a45;
+  --gold: #75602f;
+  --gold-bright: #75602f;
+  --text-main: #75602f;
+  --btn-solid-text: #faf5e8;
+  --bg-ivory: #faf5e8;
+  --text-on-ivory: #75602f;
+  --gold-on-ivory: #75602f;
+}
+
+:root {
+  /* Derived semantic opacity scales — strictly mixed from active theme tokens */
+  --text-muted: color-mix(in srgb, var(--text-main) 82%, transparent);
+  --text-subtle: color-mix(in srgb, var(--text-main) 68%, transparent);
+  --text-on-ivory-muted: color-mix(in srgb, var(--text-on-ivory) 78%, transparent);
+
+  --gold-line: color-mix(in srgb, var(--gold) 44%, transparent);
+  --gold-line-soft: color-mix(in srgb, var(--gold) 24%, transparent);
+  --gold-tint: color-mix(in srgb, var(--gold) 12%, transparent);
+  --gold-on-ivory-line: color-mix(in srgb, var(--gold-on-ivory) 38%, transparent);
+
+  /* Function accents derived from theme palette */
+  --haldi-accent: var(--gold);
+  --haldi-rose: var(--accent-mid);
+  --sangeet-accent: var(--gold);
+  --reception-accent: var(--gold-bright);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-devanagari: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+
+  /* Layout */
+  --content-max: 72rem;
+  --section-pad-y: clamp(4.25rem, 8vw, 7rem);
+  --section-pad-x: clamp(1.25rem, 5vw, 2.5rem);
+
+  /* Motion — restrained custom curves */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-unfold: cubic-bezier(0.22, 1, 0.36, 1);
+}
